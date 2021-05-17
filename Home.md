@@ -1,1 +1,1 @@
-[Basic Usages](Basic Usages)
+[Basic Usages](BasicUsages)
