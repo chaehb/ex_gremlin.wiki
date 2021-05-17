@@ -7,7 +7,7 @@
 
 Install from Hex.pm: 
 
-<div class='text-red'>*not supported yet*</div>
+<div class='color-text-danger mb-2'>*not supported yet*</div>
 
 ```elixir
 def dips do
