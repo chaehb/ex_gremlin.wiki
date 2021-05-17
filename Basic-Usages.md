@@ -1,7 +1,7 @@
-1 Background
+1. Background
 - ExGremlin inspired and rewritten from Gremlex
 - So the basic usages are the same as Gremlex's usages.
 
-2 Gremlin Query
+2. Gremlin Query
 
-3
+3. Management Query
