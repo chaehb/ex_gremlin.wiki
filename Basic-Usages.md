@@ -5,7 +5,8 @@
 
 ## Installation
 
-Install from Hex.pm: (<div class='text-red'>*not supported yet*</div>)
+Install from Hex.pm: 
+<div class='text-red'>*not supported yet*</div>
 ```elixir
 def dips do
   [
