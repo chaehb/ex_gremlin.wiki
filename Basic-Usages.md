@@ -5,8 +5,17 @@
 
 ## Installation
 
+Install from Hex.pm: (*not supported yet*)
+```elixir
+def dips do
+  [
+    {:ex_gremlin, "~> x.x.x}
+  ]
+end
+```
+
 ## Gremlin Query
-*(from Gremlex README.md)*
+*(from Gremlex's README.md)*
 
 The two main modules that you'll want to use are `ExGremlin.Graph` and `ExGremlin.Client`.
 
