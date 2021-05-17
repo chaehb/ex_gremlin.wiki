@@ -9,6 +9,8 @@ Install from Hex.pm:
 
 <div class='color-text-danger mb-2'>*not supported yet*</div>
 
+<div class="color-text-danger mb-2">.color-text-danger</div>
+
 ```elixir
 def dips do
   [
