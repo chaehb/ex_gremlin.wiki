@@ -1,1 +1,1 @@
-ExGremlin Usages
+[Basic Usages](basic_usages)
