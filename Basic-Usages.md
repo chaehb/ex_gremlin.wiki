@@ -7,6 +7,10 @@
 
 Install from Hex.pm: _**(- not supported yet)**_
 
+```
+- text in red
+```
+
 ```elixir
 def dips do
   [
