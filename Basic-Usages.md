@@ -5,7 +5,7 @@
 
 ## Installation
 
-Install from Hex.pm: (*not supported yet*)
+Install from Hex.pm: (<font color='red'>*not supported yet</font>*)
 ```elixir
 def dips do
   [
