@@ -5,7 +5,7 @@
 
 ## Installation
 
-Install from Hex.pm: _**(not supported yet)**_
+Install from Hex.pm: _**(- not supported yet)**_
 
 ```elixir
 def dips do
