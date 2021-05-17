@@ -1,2 +1,2 @@
-- [Install and Configure](Install-Configure)
+- [Install and Configure](Install-and-Configure)
 - [Basic Usages](Basic-Usages)
