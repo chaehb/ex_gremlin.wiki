@@ -1,23 +1,8 @@
+
 ## Background
 - ExGremlin inspired and rewritten from Gremlex
 - So the basic usages are the same as Gremlex's usages.
 - The `*` marked usages are ex_gremlin specific functionalities.
-
-## Installation
-
-Install from Hex.pm: _**(- not supported yet)**_
-
-```
-- text in red
-```
-
-```elixir
-def dips do
-  [
-    {:ex_gremlin, "~> x.x.x}
-  ]
-end
-```
 
 ## Gremlin Query
 *(from Gremlex's README.md)*
